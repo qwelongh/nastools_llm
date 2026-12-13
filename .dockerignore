@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+*.sock
+
+.git/
+.github/
+.idea/
+.vscode/
+.agents/
+.aws/
+.codex/
+
+*.zip
+docker/volume.png

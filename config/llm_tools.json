@@ -1,0 +1,91 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "mcp_tools_search_web",
+      "description": "\nSearch the web using the local SearXNG instance.\nMAX_CALLS = 5\n\nArgs:\n    query: Search query.\n    max_results: Maximum number of results, between 1 and 10.\n",
+      "parameters": {
+        "type": "object",
+        "title": "search_webArguments",
+        "properties": {
+          "query": {
+            "title": "Query",
+            "type": "string"
+          },
+          "max_results": {
+            "default": 5,
+            "title": "Max Results",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mcp_tools_search_tmdb",
+      "description": "\nSearch movies and TV shows using TMDB.\nMAX_CALLS = 2\n\nArgs:\n    title: Movie or TV title to search for.\n",
+      "parameters": {
+        "type": "object",
+        "title": "search_tmdbArguments",
+        "properties": {
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "mcp_tools_search_tmdb_details",
+      "description": "\nGet TV show details including the full seasons list from TMDB.\nMAX_CALLS = 3\n\nArgs:\n    tv_id: TMDB TV show id, e.g. 91768.\n",
+      "parameters": {
+        "type": "object",
+        "title": "search_tmdb_detailsArguments",
+        "properties": {
+          "tv_id": {
+            "title": "Tv Id",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "tv_id"
+        ]
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_datetime",
+      "description": "Returns the current local date and time in ISO 8601 format, with the IANA time zone name",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_info",
+      "description": "Get runtime info (OS name), may call when user asks about local files or shell commands",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    }
+  }
+]
